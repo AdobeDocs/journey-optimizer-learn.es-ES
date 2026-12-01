@@ -3,9 +3,9 @@ user-guide-title: Tutoriales de Journey Optimizer
 user-guide-breadcrumb: Journey Optimizer Learn
 user-guide-description: Estos son los tutoriales de Journey Optimizer.
 auto-video-transcripts: true
-source-git-commit: 71ab3fccd68cf11ccc392533220ce455e302fb66
+source-git-commit: bd7ef4d89a72dcea0cb04a8518bb68bb78980e2c
 workflow-type: tm+mt
-source-wordcount: '1605'
+source-wordcount: '1601'
 ht-degree: 99%
 ---
 
@@ -14,7 +14,6 @@ ht-degree: 99%
 + [Tutoriales de Journey Optimizer](/help/_ajo-main/overview.md)
 + Introducción a Journey Optimizer {#introduction-to-journey-optimizer}
   + [Tutoriales de Journey Optimizer: información general](/help/introduction/journey-optimizer-overview.md)
-  + {hide-from-toc}[Introducción a Journey Optimizer](/help/introduction/introduction.md)
   + [Funcionalidades clave](/help/introduction/key-capabilities.md)
   + [Funciones y la interfaz de usuario](/help/introduction/roles-and-the-user-interface-feature-video.md)
   + {hide-from-toc}[Arquitectura](/help/introduction/architecture.md)
