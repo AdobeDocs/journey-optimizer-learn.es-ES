@@ -1,12 +1,11 @@
 ---
 title: 'Ejercicio 3: crear un método de clasificación y una estrategia de selección'
-description: Cree un modelo personalizado de optimización de IA y una fórmula de clasificación basada en reglas y, a continuación, combine la colección de ofertas, las reglas de elegibilidad y el método de clasificación en una estrategia de selección reutilizable.
-feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration:
-last-substantial-update: 2026-11-20
+description: Cree un modelo de optimización de IA y una fórmula de clasificación y, a continuación, combine ofertas, reglas de elegibilidad y clasificación en una estrategia de selección reutilizable.
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 459
+last-substantial-update: 2026-12-04
 jira: KT-23210
 index: false
 recommendations: noCatalog, noDisplay
@@ -34,9 +33,9 @@ level_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 02a0931f8d9ae06241d6f78cee47c61ba70bd2bb
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '72'
+source-wordcount: '65'
 ht-degree: 0%
 ---
 

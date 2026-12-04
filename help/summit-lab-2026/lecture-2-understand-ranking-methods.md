@@ -2,9 +2,9 @@
 title: 'Conferencia 2: Comprender los métodos de clasificación'
 description: Obtenga información acerca de los distintos métodos de clasificación disponibles en Adobe Journey Optimizer Decisioning, incluidos los modelos de optimización de IA y las fórmulas de clasificación basadas en reglas.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
+role: Developer, User
+level: Beginner
+doc-type: Feature Video
 duration: 153
 last-substantial-update: '2026-05-22T00:00:00.000Z'
 jira: KT-21384
@@ -36,7 +36,7 @@ level_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
 source-wordcount: '52'
 ht-degree: 0%
