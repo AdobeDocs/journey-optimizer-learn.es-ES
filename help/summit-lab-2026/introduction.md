@@ -1,11 +1,11 @@
 ---
-title: 'Toma de decisiones con tecnología de IA para experiencias web en Adobe Journey Optimizer: Introducción'
-description: Aprenda a construir un sistema de toma de decisiones con Adobe Journey Optimizer. Configure una lógica que identifique la oferta de producto más adecuada por cliente, teniendo en cuenta el perfil financiero y las acciones en tiempo real, y luego implemente de forma coherente mediante banners web y SMS.
+title: 'Adobe Journey Optimizer web decisioning: introducción'
+description: Obtenga información sobre cómo crear un flujo de trabajo de toma de decisiones en Adobe Journey Optimizer para seleccionar ofertas de productos personalizadas y entregarlas a través de banners web y SMS.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Tutorial
-duration: 168
+duration: 169
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21181
 autotag-review: '2026-05-12T17:43:19.265Z'
@@ -34,9 +34,9 @@ level_v2:
 topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
     internal-label: Web experience
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '135'
+source-wordcount: '161'
 ht-degree: 0%
 ---
 
@@ -46,6 +46,10 @@ Presentado originalmente en Adobe Summit 2026 como Lab L610, este tutorial le gu
 
 En el transcurso de cinco ejercicios, aprenderá a construir un sistema de toma de decisiones para SecurFinancial mediante Adobe Journey Optimizer. Puede configurar una lógica que identifique la oferta de producto más adecuada por cliente en función de su perfil financiero y acciones en tiempo real, y luego implementarla de forma coherente mediante un banner web y SMS.
 
->[!VIDEO](https://video.tv.adobe.com/v/3489061/?captions=spa&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3489058/?learn=on&enablevpops)
 
-Vea el libro [aquí](https://adobelabs.dev/developers/l610/).
+Vea el libro de laboratorio de Summit [aquí](https://adobelabs.dev/events/summit26/developers/l610/).
+
+>[!NOTE]
+>
+>El entorno de laboratorio utilizado en este tutorial solo estuvo disponible durante la sesión de cumbre en directo. Utilice el libro Summit Lab como referencia para comprender el flujo de trabajo. Es posible que no pueda reproducir cada paso en su propio entorno.
