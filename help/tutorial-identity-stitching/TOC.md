@@ -5,14 +5,13 @@ role: Developer
 level: Beginner
 breadcrumb-title: tutorial sobre vinculación de identidad en aep
 breadcrumb-url: /docs/journey-optimizer-learn/tutorial-on-identity-stitching-in-aep/introduction
+
 auto-video-transcripts: true
 source-git-commit: 71b42350370d12ce677bf075d8b48edcbe541ab4
 workflow-type: tm+mt
-source-wordcount: '59'
-ht-degree: 54%
-
+source-wordcount: '66'
+ht-degree: 50%
 ---
-
 
 # Tutorial sobre vinculación de identidad en AEP{#tutorial-on-identity-stitching-in-aep}
 

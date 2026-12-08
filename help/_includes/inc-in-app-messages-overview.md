@@ -1,9 +1,8 @@
 ---
 source-git-commit: ab619c80bcc5df95af8e80c664c42e5c281bc648
 workflow-type: tm+mt
-source-wordcount: '446'
-ht-degree: 0%
-
+source-wordcount: '474'
+ht-degree: 4%
 ---
 # Mensajes en la aplicación
 
@@ -26,7 +25,7 @@ Algunos ejemplos son:
 |----------------------------------|------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Alta participación del usuario | Registra a los usuarios mientras están activos en la aplicación, lo que garantiza una mayor visibilidad y acción | <ul><li>Tutoriales de incorporación</li><li>Anuncios de funcionalidades</li><li>Ventanas emergentes de soporte en tiempo real</li></ul> |
 | Relevante desde el contexto | Permite activar mensajes mediante el comportamiento del usuario, para que sean oportunos y personalizados | <ul><li> Ampliar venta después del uso de funciones</li><li> Empujones por inactividad</li><li> Mensajes de error o de éxito</li></ul> |
-| Entrega en tiempo real | Habilita la comunicación inmediata para actualizaciones urgentes o críticas | <ul><li> Interrupciones del sistema</li><li>Confirmaciones de transacción</li><li>Errores de pago</li></ul> |
+| Envío en tiempo real | Habilita la comunicación inmediata para actualizaciones urgentes o críticas | <ul><li> Interrupciones del sistema</li><li>Confirmaciones de transacción</li><li>Errores de pago</li></ul> |
 | Sin dependencia de canales externos | Mantiene la experiencia del usuario contenida dentro del producto sin depender del correo electrónico/SMS | <ul><li> Recordatorios de finalización del tutorial</li><li>Alertas de caducidad de prueba</li></ul> |
 | Mejor potencial de conversión | Los mensajes colocados en contexto se convierten mejor que los mensajes fuera de la plataforma | <ul><li> Mensajes de actualización después de alcanzar los límites del plan</li><li>Encuestas en la aplicación</li></ul> |
 | Personalización y segmentación | Se puede personalizar según los datos de usuario o los eventos de la aplicación | <ul><li> Mensajes adaptados al nivel de usuario o de actividad</li><li> Alertas específicas de funciones </li></ul> |
