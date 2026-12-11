@@ -28,7 +28,7 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: dc29219ecc60b914f89ab5f7f8a67b67dfcd491a
 workflow-type: tm+mt
 source-wordcount: '3810'
 ht-degree: 35%
@@ -296,7 +296,7 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-### Actividades activas
+### Actividades en directo
 
 Las actividades en directo ofrecen actualizaciones persistentes en tiempo real en la pantalla de bloqueo de iOS/Dynamic Island y en la pantalla de notificaciones de Android a medida que progresa una actividad (por ejemplo, un pedido en preparación o una entrega en tránsito).
 
@@ -358,7 +358,7 @@ CARDS
 
 ### SMS/MMS/RCS
 
-Configure **canales SMS/MMS/RCS** con los proveedores estándar (Twilio, Synch o Infobip) o usando un proveedor de SMS personalizado:
+Configure **canales SMS/MMS/RCS** con los proveedores estándar (Twilio, Sinch o Infobip) o usando un proveedor de SMS personalizado:
 
 <!--
 CARDS
