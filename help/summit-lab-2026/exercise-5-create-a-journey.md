@@ -36,4 +36,4 @@ ht-degree: 0%
 
 En este ejercicio, se reutiliza la estrategia de selección en un recorrido activado por el comportamiento para la entrega de ofertas SMS.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509233/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509237/?captions=spa&learn=on&enablevpops)
