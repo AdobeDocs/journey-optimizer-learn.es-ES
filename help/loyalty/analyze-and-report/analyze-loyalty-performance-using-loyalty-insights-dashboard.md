@@ -1,6 +1,6 @@
 ---
-title: Analizar el rendimiento de la lealtad con el panel de perspectivas
-description: Explore el panel de perspectivas de fidelización, donde las perspectivas generadas por IA muestran cambios significativos y dan prioridad a los resultados por KPI.
+title: Analizar el rendimiento de lealtad con el panel de control de datos
+description: Explore el panel de control Datos de lealtad, donde los datos generados por IA muestran cambios significativos y priorizan los hallazgos por KPI.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -17,13 +17,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '48'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Analizar el rendimiento de la lealtad con el panel de perspectivas
+# Analizar el rendimiento de lealtad con el panel de control de datos
 
-Explore el panel de perspectivas de fidelización, donde las perspectivas generadas por IA muestran cambios significativos y dan prioridad a los resultados por KPI.
+Explore el panel de control Datos de lealtad, donde los datos generados por IA muestran cambios significativos y priorizan los hallazgos por KPI.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3502413/?learn=on&enablevpops)

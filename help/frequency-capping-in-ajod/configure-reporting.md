@@ -1,6 +1,6 @@
 ---
-title: Configuración de fuentes de datos de informes
-description: Este paso implica la configuración de las fuentes de datos necesarias en Adobe Experience Platform para habilitar la creación de informes sobre las impresiones de oferta y las interacciones de clics. El conjunto de datos utilizado para capturar estos eventos debe basarse en un esquema que incluya el grupo de campos Detalles web para admitir las capacidades de creación de informes.
+title: Configuración de fuentes de datos de creación de informes
+description: Este paso consiste en configurar las fuentes de datos necesarias en Adobe Experience Platform para habilitar la creación de informes sobre las impresiones de ofertas y las interacciones de clics. El conjunto de datos utilizado para capturar estos eventos debe basarse en un esquema que incluya el grupo de campos Detalles web para admitir las funcionalidades de creación de informes.
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,15 +25,15 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '94'
-ht-degree: 0%
+ht-degree: 100%
 ---
-# Configuración de fuentes de datos de informes
+# Configuración de fuentes de datos de creación de informes
 
-Para comenzar a configurar los informes de Adobe Journey Optimizer Offer Decisioning
+Para iniciar la configuración de la creación de informes de Adobe Journey Optimizer Offer Decisioning
 
-- Iniciar sesión en _&#x200B;**Journey Optimizer**&#x200B;_
+- Inicie sesión en _**Journey Optimizer**_
 
-- Vaya a _&#x200B;**Administración ->Configuraciones ->Informes ->Administrar ->Agregar conjunto de datos**&#x200B;_
-- Seleccione _&#x200B;**Weather-schema-dataset**&#x200B;_, que almacena los eventos de impresión de ofertas y clics generados en el tutorial anterior.
+- Vaya a _**Administración -> Configuraciones -> Creación de informes -> Administrar -> Añadir conjunto de datos**_
+- Seleccione el _**Weather-schema-dataset**_, que almacena los eventos de impresión y clic de ofertas generados en el tutorial anterior.

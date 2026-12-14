@@ -1,5 +1,5 @@
 ---
-title: Prueba de la solución
+title: Probar la solución
 description: Cree una página web sencilla para capturar eventos de impresión y clics en las ofertas.
 feature: Decisioning
 role: User
@@ -25,11 +25,11 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '241'
-ht-degree: 1%
+ht-degree: 100%
 ---
-# Prueba de la solución
+# Probar la solución
 
 ## Implementar los recursos de muestra
 
@@ -41,7 +41,7 @@ Compruebe la instalación ejecutando:
 
 `npm -v`
 
-## Configurar la carpeta del proyecto
+## Configure la carpeta del proyecto
 
 Cree un nuevo directorio para la aplicación de ejemplo con los siguientes comandos:
 
@@ -49,45 +49,45 @@ Cree un nuevo directorio para la aplicación de ejemplo con los siguientes coman
 
 `cd frequency-capping `
 
-## Inicializar el proyecto
+## Inicialice el proyecto
 
 `npm init -y`
 
-## Instalación de los marcos necesarios
+## Instale los marcos de trabajo necesarios
 
 `npm install express`
 
-## Copiar archivos de recursos
+## Copie archivos de recursos
 
 * Descomprima y coloque el contenido de [server.zip](assets/server.zip) en la carpeta `frequency-capping`.
-* Extraiga el contenido de [public.zip](assets/public.zip)en la carpeta &#39;frequency-capping&#39;
+* Extraiga el contenido de [public.zip](assets/public.zip) en la carpeta “frequency-capping”
 
-## Actualizar la URL de superficie en el archivo javascript
+## Actualice la URL de superficie en el archivo JavaScript
 
 Abra `frequency-capping.js` ubicado en `public\scripts` y actualice la propiedad de superficies para que coincida con la configuración de canal utilizada en la campaña
 
-## Servidor js del nodo de inicio
+## Inicie el servidor de Node.js
 
-Vaya a la carpeta `c:\frequency-capping`. Ejecute el comando `node server.js` para iniciar el servidor node js en el puerto 3000
+Vaya a la carpeta `c:\frequency-capping`. Ejecute el comando `node server.js` para iniciar el servidor Node.js en el puerto 3000
 
 
-## Actualizar la propiedad de etiquetas de Adobe Experience Platform
+## Actualice la propiedad de etiquetas de Adobe Experience Platform
 
-Abra el archivo `frequency-capping.html` ubicado en la carpeta `public` en el editor de texto y reemplace la etiqueta script por la etiqueta script de su propiedad Adobe Experience Platform Tag creada en el paso anterior de este tutorial. Asegúrese de guardar el archivo
+Abra el archivo `frequency-capping.html` ubicado en la carpeta `public` en un editor de texto y reemplace la etiqueta script por la etiqueta script de su propiedad de etiquetas de Adobe Experience Platform creada en el paso anterior de este tutorial. Asegúrese de guardar el archivo
 
 ```
 <script src="https://assets.adobedtm.com/AEM_TAGS/launch-ENabcd1234.min.js" async></script>
 ```
 
-## Interacción con las ofertas
+## Interactuar con las ofertas
 
-* Abre la [página web](http://localhost:3000) en tu navegador favorito.
-* Interacción con la oferta
+* Abra la [página web](http://localhost:3000) en su explorador favorito.
+* Interactuar con la oferta
 * Actualizar la página
-* Según las reglas de restricción de frecuencia, debería ver una oferta nueva
+* Según las reglas de restricción de frecuencia, debería ver una nueva oferta
 
 ## Ver el informe
 
 * Inicie sesión en Journey Optimizer
-* Vaya a Administración de Recorrido ->Campañas
-* Haga clic en la campaña y luego seleccione el informe correspondiente en el menú del informe.
+* Vaya a Administración de recorrido -> Campañas
+* Haga clic en la campaña y, a continuación, seleccione el informe correspondiente en el menú de informes.

@@ -1,6 +1,6 @@
 ---
-title: Explore las opciones de configuración para los desafíos de fidelidad
-description: Explore las opciones de configuración que admiten los desafíos de lealtad, incluida la configuración global, los informes, las recompensas, la asignación de eventos, el inventario de productos y las exclusiones. Para obtener instrucciones detalladas sobre la configuración, vea los vídeos dedicados a los proveedores de recompensas y la asignación de eventos.
+title: Explorar las opciones de configuración para los retos de lealtad
+description: Explore las opciones de configuración que admiten los retos de lealtad, incluida la configuración global, la creación de informes, las recompensas, la asignación de eventos, el inventario de productos y las exclusiones. Para obtener instrucciones detalladas sobre la configuración, mire los vídeos dedicados a los proveedores de recompensas y la asignación de eventos.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -23,13 +23,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 07cd7b44db7e534b5b7b3cf7b96fe7ce584047c3
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '80'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Explore las opciones de configuración para los desafíos de fidelidad
+# Explorar las opciones de configuración para los retos de lealtad
 
-Explore las opciones de configuración que admiten los desafíos de lealtad, incluida la configuración global, los informes, las recompensas, la asignación de eventos, el inventario de productos y las exclusiones. Para obtener instrucciones detalladas sobre la configuración, vea los vídeos dedicados a los proveedores de recompensas y la asignación de eventos.
+Explore las opciones de configuración que admiten los retos de lealtad, incluida la configuración global, la creación de informes, las recompensas, la asignación de eventos, el inventario de productos y las exclusiones. Para obtener instrucciones detalladas sobre la configuración, mire los vídeos dedicados a los proveedores de recompensas y la asignación de eventos.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504417/?captions=spa&learn=on&enablevpops)

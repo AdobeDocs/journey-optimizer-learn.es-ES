@@ -1,6 +1,6 @@
 ---
-title: Configurar la mensajería del ciclo vital para su desafío
-description: Aprenda a configurar la mensajería multicanal para cada fase de un desafío de fidelidad.
+title: Configuración de la mensajería del ciclo de vida para su reto
+description: Aprenda a configurar la mensajería multicanal para cada fase de un reto de lealtad.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 52
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '52'
+ht-degree: 100%
 ---
 
+# Configuración de la mensajería del ciclo de vida para su reto
 
-# Configurar la mensajería del ciclo vital para su desafío
-
-Aprenda a configurar la mensajería multicanal para cada fase de un desafío de fidelidad, desde invitaciones y mensajes de participación hasta notificaciones de finalización y recompensa.
+Aprenda a configurar la mensajería multicanal para cada fase de un reto de lealtad, desde invitaciones y mensajes de participación hasta notificaciones de finalización y recompensa.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497458/?captions=spa&learn=on&enablevpops)

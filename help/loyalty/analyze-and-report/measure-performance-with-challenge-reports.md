@@ -1,6 +1,6 @@
 ---
-title: Medir el rendimiento de los desafíos con informes de desafíos
-description: Utilice informes y paneles de desafío para medir la participación, las tasas de finalización y los ingresos de su programa de fidelidad.
+title: Medir el rendimiento de los retos con informes de retos
+description: Utilice los informes y paneles de control de retos para medir la participación, las tasas de finalización y los ingresos de su programa de lealtad.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 6494b51da77e23e184d33e235fd612700b2a801d
-workflow-type: tm+mt
-source-wordcount: 44
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '44'
+ht-degree: 100%
 ---
 
+# Medir el rendimiento de los retos con informes de retos
 
-# Medir el rendimiento de los desafíos con informes de desafíos
-
-Utilice informes y paneles de desafío para medir la participación, las tasas de finalización y los ingresos de su programa de fidelidad.
+Utilice los informes y paneles de control de retos para medir la participación, las tasas de finalización y los ingresos de su programa de lealtad.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497562/?captions=spa&learn=on&enablevpops)

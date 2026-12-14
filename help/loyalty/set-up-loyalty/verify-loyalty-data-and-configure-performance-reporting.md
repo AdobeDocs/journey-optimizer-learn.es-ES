@@ -1,6 +1,6 @@
 ---
-title: Verificar datos de fidelidad y configurar informes de rendimiento
-description: Obtenga información sobre cómo probar la ingesta de datos de eventos y perfiles de fidelidad, comprobar conjuntos de datos y perfiles de cliente unificados y configurar los ajustes de Rendimiento de fidelidad.
+title: Verificación de los datos de lealtad y configuración de la creación de informes de rendimiento
+description: Aprenda a probar la ingesta de perfiles de lealtad y datos de evento, verificar conjuntos de datos y perfiles de cliente unificados y establecer la configuración de Rendimiento de lealtad.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: c6d18e0a5cc1f80affb52852be6d7fcc6c832fe1
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Verificar datos de fidelidad y configurar informes de rendimiento
+# Verificación de los datos de lealtad y configuración de la creación de informes de rendimiento
 
-Obtenga información sobre cómo enviar datos de evento y perfil de lealtad de ejemplo a Adobe Experience Platform, comprobar que aparecen en los conjuntos de datos y el perfil de cliente unificado y, a continuación, seleccionar los conjuntos de datos y priorizar un KPI en la configuración de Rendimiento de lealtad.
+Obtenga información sobre cómo enviar datos de evento y de perfil de lealtad de ejemplo a Adobe Experience Platform, comprobar que aparecen en los conjuntos de datos y en el perfil de cliente unificado y, a continuación, seleccionar los conjuntos de datos y priorizar un KPI en la configuración de Rendimiento de lealtad.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504123/?captions=spa&learn=on)

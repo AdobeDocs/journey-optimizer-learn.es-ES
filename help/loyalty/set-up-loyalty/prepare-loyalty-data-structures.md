@@ -1,6 +1,6 @@
 ---
 title: Preparación de estructuras de datos de lealtad
-description: Aprenda a crear esquemas XDM y conjuntos de datos con perfil habilitado en Adobe Experience Platform para recibir datos de perfil de miembro socio y datos de evento de fidelidad.
+description: Aprenda a crear esquemas XDM y conjuntos de datos habilitados para perfiles en Adobe Experience Platform para recibir datos de perfil de miembros y datos de eventos de lealtad.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # Preparación de estructuras de datos de lealtad
 
-Aprenda a configurar los esquemas XDM y los conjuntos de datos con perfil habilitado necesarios para recibir datos de miembros y eventos de fidelidad en Adobe Experience Platform.
+Obtenga información sobre cómo configurar los esquemas XDM y los conjuntos de datos habilitados para perfiles necesarios para recibir datos de miembros de lealtad y datos de evento en Adobe Experience Platform.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504141/?captions=spa&learn=on)

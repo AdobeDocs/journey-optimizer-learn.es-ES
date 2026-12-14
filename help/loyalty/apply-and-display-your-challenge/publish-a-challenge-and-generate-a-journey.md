@@ -1,6 +1,6 @@
 ---
-title: Publicación de un desafío y generación de un recorrido
-description: Obtenga información sobre cómo publicar un desafío y generar automáticamente un recorrido. Descubra cómo se traducen las comunicaciones de desafío en orquestación de recorrido, revise la estructura de recorrido generada y personalícela con condiciones, decisiones o lógica de optimización adicionales.
+title: Publicación de un reto y generación de un recorrido
+description: Aprenda a publicar un reto y generar automáticamente un recorrido. Descubra cómo se traducen las comunicaciones de retos en la orquestación de recorrido, revise la estructura del recorrido generada y personalícela con condiciones, toma de decisiones o lógica de optimización adicionales.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -28,15 +28,13 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 84
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '84'
+ht-degree: 100%
 ---
 
+# Publicación de un reto y generación de un recorrido
 
-# Publicación de un desafío y generación de un recorrido
-
-Obtenga información sobre cómo publicar un desafío y generar automáticamente un recorrido. Descubra cómo se traducen las comunicaciones de desafío en orquestación de recorrido, revise la estructura de recorrido generada y personalícela con condiciones, decisiones o lógica de optimización adicionales.
+Aprenda a publicar un reto y generar automáticamente un recorrido. Descubra cómo se traducen las comunicaciones de retos en la orquestación de recorrido, revise la estructura del recorrido generada y personalícela con condiciones, toma de decisiones o lógica de optimización adicionales.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3498580/?captions=spa&learn=on&enablevpops)
