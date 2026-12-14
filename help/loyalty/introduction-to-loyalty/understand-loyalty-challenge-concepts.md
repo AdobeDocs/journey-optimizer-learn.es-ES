@@ -1,6 +1,6 @@
 ---
-title: Comprensión de los conceptos de desafío de lealtad
-description: Comprender los conceptos y el vocabulario principales detrás de Journey Optimizer Loyalty. Aprenderá lo que constituye un desafío de lealtad (desafíos, tareas y recompensas) y cómo encajan las piezas, por lo que tendrá el modelo mental que necesita antes de crear uno en el siguiente módulo.
+title: Comprensión de los conceptos de los retos de lealtad
+description: Comprenda los conceptos principales y el vocabulario de Adobe Journey Optimizer Loyalty. Aprenderá qué compone un reto de lealtad (retos, tareas y recompensas) y cómo encajan las piezas, para contar con el modelo mental necesario antes de crear uno en el siguiente módulo.
 role: Admin, User
 level: Beginner
 doc-type: Slideshow
@@ -20,14 +20,14 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '90'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Comprensión de los conceptos de desafío de lealtad
+# Comprensión de los conceptos de los retos de lealtad
 
-Comprender los conceptos y el vocabulario principales detrás de Journey Optimizer Loyalty. Uno aprende lo que constituye un desafío de lealtad y cómo encajan las piezas, de modo que tiene el modelo mental que necesita antes de construir uno en el siguiente módulo.
+Comprenda los conceptos principales y el vocabulario de Adobe Journey Optimizer Loyalty. Aprenderá qué conforma un reto de lealtad y cómo encajan las piezas para disponer del modelo mental necesario antes de crear uno en el siguiente módulo.
 
 >[!SLIDE](understand-loyalty-challenge-concepts)
 

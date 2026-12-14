@@ -1,5 +1,5 @@
 ---
-title: Configurar un proveedor de recompensas por fidelidad
+title: Configuración de un proveedor de recompensas por lealtad
 description: Aprenda a configurar un proveedor de recompensas.
 level: Beginner
 doc-type: Feature Video
@@ -26,15 +26,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 48
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '48'
+ht-degree: 100%
 ---
 
+# Configuración de un proveedor de recompensas por lealtad
 
-# Configurar un proveedor de recompensas por fidelidad
+Aprenda a configurar un proveedor de recompensas, crear definiciones de recompensas y configurar cargas útiles de recompensas para que Adobe Journey Optimizer pueda emitir recompensas de lealtad a través de su sistema de recompensas externo.
 
-Aprenda a configurar un proveedor de recompensas, crear definiciones de recompensas y configurar cargas de recompensas para que Adobe Journey Optimizer pueda emitir recompensas de lealtad a través de su sistema de recompensas externo.
-
->[!VIDEO](https://video.tv.adobe.com/v/3497412/?captions=spa&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497346/?learn=on&enablevpops)

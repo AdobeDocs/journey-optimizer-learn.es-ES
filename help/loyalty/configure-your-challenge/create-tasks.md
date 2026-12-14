@@ -1,6 +1,6 @@
 ---
-title: Cree tareas para el desafío de fidelidad
-description: Aprenda a crear y configurar tareas de desafío de lealtad mediante actividades de compra, gasto y evento personalizado, incluidas reglas de elegibilidad, exclusiones y plantillas de tareas reutilizables.
+title: Cree tareas para su reto de lealtad
+description: Aprenda a crear y configurar tareas de retos de lealtad mediante actividades de compra, gasto y eventos personalizados, incluidas reglas de elegibilidad, exclusiones y plantillas de tareas reutilizables.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 60
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '60'
+ht-degree: 100%
 ---
 
+# Cree tareas para su reto de lealtad
 
-# Cree tareas para el desafío de fidelidad
+Aprenda a crear y configurar tareas de retos de lealtad mediante actividades de compra, gasto y eventos personalizados, incluidas reglas de elegibilidad, exclusiones y plantillas de tareas reutilizables.
 
-Aprenda a crear y configurar tareas de desafío de lealtad mediante actividades de compra, gasto y evento personalizado, incluidas reglas de elegibilidad, exclusiones y plantillas de tareas reutilizables.
-
->[!VIDEO](https://video.tv.adobe.com/v/3496445/?captions=spa&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496442/?learn=on&enablevpops)

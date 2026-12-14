@@ -1,6 +1,6 @@
 ---
 title: Configuración de recompensas
-description: Aprenda a configurar recompensas de desafío seleccionando tipos de recompensa, definiendo métodos de entrega y recompensando a los participantes en hitos clave o al finalizar el desafío.
+description: Aprenda a configurar las recompensas de los retos seleccionando tipos de recompensa, definiendo métodos de envío y recompensando a quienes participan en hitos clave o al completar el reto.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 50
-ht-degree: 8%
-
+workflow-type: ht
+source-wordcount: '50'
+ht-degree: 100%
 ---
-
 
 # Configuración de recompensas
 
-Aprenda a configurar recompensas de desafío seleccionando tipos de recompensa, definiendo métodos de entrega y recompensando a los participantes en hitos clave o al finalizar el desafío.
+Aprenda a configurar las recompensas de los retos seleccionando tipos de recompensa, definiendo métodos de envío y recompensando a quienes participan en hitos clave o al completar el reto.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496484/?captions=spa&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496481/?learn=on&enablevpops)

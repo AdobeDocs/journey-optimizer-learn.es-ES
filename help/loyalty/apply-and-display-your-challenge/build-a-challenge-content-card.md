@@ -1,6 +1,6 @@
 ---
-title: Crear una tarjeta de contenido de desafío
-description: Aprenda a crear una tarjeta de contenido de desafío con plantillas, imágenes, botones y configuraciones de aplicación creados previamente para promover desafíos de lealtad y mostrar el progreso de los participantes en la aplicación.
+title: Creación de una tarjeta de contenido de reto
+description: Aprenda a crear una tarjeta de contenido de reto mediante plantillas prediseñadas, imágenes, botones y configuraciones de la aplicación para promocionar retos de lealtad y mostrar el progreso de las personas participantes en su aplicación.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -27,15 +27,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 64
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '64'
+ht-degree: 100%
 ---
 
+# Creación de una tarjeta de contenido de reto
 
-# Crear una tarjeta de contenido de desafío
+Aprenda a crear una tarjeta de contenido de reto mediante plantillas prediseñadas, imágenes, botones y configuraciones de la aplicación para promocionar retos de lealtad y mostrar el progreso de las personas participantes en su aplicación.
 
-Aprenda a crear una tarjeta de contenido de desafío con plantillas, imágenes, botones y configuraciones de aplicación creados previamente para promover desafíos de lealtad y mostrar el progreso de los participantes en la aplicación.
-
->[!VIDEO](https://video.tv.adobe.com/v/3496532/?captions=spa&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496529/?learn=on&enablevpops)

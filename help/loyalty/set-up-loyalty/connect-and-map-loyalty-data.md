@@ -1,6 +1,6 @@
 ---
-title: Conexión y asignación de datos de fidelidad
-description: Obtenga información sobre cómo configurar una conexión de origen de API HTTP y flujos de datos en Adobe Experience Platform y, a continuación, asignar campos de perfil y evento de fidelidad a sus conjuntos de datos.
+title: Conexión y asignación de datos de lealtad
+description: Obtenga información sobre cómo configurar una conexión de fuente de API HTTP y flujos de datos en Adobe Experience Platform y, a continuación, asignar campos de perfil y evento de lealtad a sus conjuntos de datos.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Conexión y asignación de datos de fidelidad
+# Conexión y asignación de datos de lealtad
 
-Obtenga información sobre cómo crear una conexión de API HTTP y flujos de datos y, a continuación, asignar campos de perfil y evento de lealtad entrantes a sus conjuntos de datos.
+Obtenga información sobre cómo crear una conexión de API HTTP y flujos de datos y, a continuación, asignar campos entrantes de perfil y evento de lealtad a sus conjuntos de datos.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504132/?captions=spa&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504118/?learn=on)

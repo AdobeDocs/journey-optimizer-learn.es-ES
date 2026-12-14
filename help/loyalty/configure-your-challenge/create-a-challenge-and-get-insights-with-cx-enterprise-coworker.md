@@ -1,6 +1,6 @@
 ---
-title: Cree un desafío de lealtad y perspectivas de superficie con CX Enterprise Coworker
-description: Aprenda a utilizar CX Enterprise Coworker para crear e iniciar desafíos de lealtad en Adobe Journey Optimizer.
+title: Crear un reto de lealtad y obtener conocimientos con CX Enterprise Coworker
+description: Aprenda a utilizar CX Enterprise Coworker para crear e iniciar retos de lealtad en Adobe Journey Optimizer.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -30,13 +30,13 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 6b3d2ad0ea5d8f185d6c8482e2f4f92f4bb75ded
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Cree un desafío de lealtad y perspectivas de superficie con CX Enterprise Coworker
+# Crear un reto de lealtad y obtener conocimientos con CX Enterprise Coworker
 
-Utilice mensajes en lenguaje sencillo para crear, configurar e iniciar desafíos de lealtad con CX Enterprise Coworker. En este vídeo, aprenderá a definir audiencias, recompensas y horarios, automatizar la configuración de los recorridos y revisar las perspectivas de los desafíos.
+Utilice indicaciones en lenguaje sencillo para crear, configurar e iniciar retos de lealtad con CX Enterprise Coworker. En este vídeo, descubra cómo establecer públicos, recompensas y programaciones, automatizar la configuración de los recorridos y revisar los datos de los retos.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496541/?captions=spa&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496528/?learn=on&enablevpops)

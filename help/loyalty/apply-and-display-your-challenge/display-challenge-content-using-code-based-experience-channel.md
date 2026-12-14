@@ -1,6 +1,6 @@
 ---
-title: Mostrar contenido de desafío mediante el canal de experiencia basado en código
-description: Aprenda a utilizar experiencias basadas en código para promover desafíos de lealtad, mostrar el progreso de los desafíos y ofrecer contenido personalizado dentro de la aplicación mediante HTML o JSON.
+title: Mostrar el contenido del reto mediante el canal de experiencia basada en código
+description: Aprenda a utilizar experiencias basadas en código para promover retos de lealtad, mostrar el progreso de los retos y ofrecer contenido personalizado en su aplicación mediante HTML o JSON.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
 
+# Mostrar el contenido del reto mediante el canal de experiencia basada en código
 
-# Mostrar contenido de desafío mediante el canal de experiencia basado en código
+Aprenda a utilizar experiencias basadas en código para promover retos de lealtad, mostrar el progreso de los retos y ofrecer contenido personalizado en su aplicación mediante HTML o JSON.
 
-Aprenda a utilizar experiencias basadas en código para promover desafíos de lealtad, mostrar el progreso de los desafíos y ofrecer contenido personalizado dentro de la aplicación mediante HTML o JSON.
-
->[!VIDEO](https://video.tv.adobe.com/v/3497468/?captions=spa&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497465/?learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
-title: Configurar un desafío de fidelidad
-description: Aprenda a configurar un desafío de lealtad seleccionando el tipo de desafío adecuado, configurando audiencias y programaciones, definiendo reglas de participación y controlando cómo se realiza el seguimiento y se recompensa el progreso.
+title: Configuración de un reto de lealtad
+description: Aprenda a configurar un reto de lealtad seleccionando el tipo de reto adecuado, configurando públicos y programaciones, definiendo reglas de participación y controlando cómo se realiza el seguimiento y se recompensa el progreso.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
 
+# Configuración de un reto de lealtad
 
-# Configurar un desafío de fidelidad
+Aprenda a configurar un reto de lealtad seleccionando el tipo de reto adecuado, configurando públicos y programaciones, definiendo reglas de participación y controlando cómo se realiza el seguimiento y se recompensa el progreso.
 
-Aprenda a configurar un desafío de lealtad seleccionando el tipo de desafío adecuado, configurando audiencias y programaciones, definiendo reglas de participación y controlando cómo se realiza el seguimiento y se recompensa el progreso.
-
->[!VIDEO](https://video.tv.adobe.com/v/3496474/?captions=spa&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496471/?learn=on&enablevpops)

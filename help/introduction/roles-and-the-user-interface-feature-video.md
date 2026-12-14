@@ -1,6 +1,6 @@
 ---
 title: Funciones y la interfaz de usuario
-description: Obtenga información sobre cómo navegar por Adobe Journey Optimizer, comprender las funciones de usuario y encontrar las herramientas y la configuración de su espacio de trabajo antes de crear su primer caso de uso.
+description: Aprenda a navegar por Adobe Journey Optimizer, comprender las funciones de usuario y encontrar las herramientas y la configuración de su espacio de trabajo antes de crear su primer caso de uso.
 feature: Get Started, Access Management
 topic: Administration
 role: Admin, Developer, User
@@ -24,13 +24,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 71ab3fccd68cf11ccc392533220ce455e302fb66
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '74'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # Funciones y la interfaz de usuario
 
-Obtenga información sobre cómo navegar por Adobe Journey Optimizer, comprender las cuatro funciones de usuario clave y encontrar las herramientas y la configuración relevantes para su función. Descubra cómo las organizaciones, los entornos limitados y los permisos configuran el espacio de trabajo antes de crear el primer caso de uso.
+Obtenga información sobre cómo navegar por Adobe Journey Optimizer, comprender las cuatro funciones de usuario clave y encontrar las herramientas y la configuración relevantes para su función. Descubra cómo las organizaciones, las zonas protegidas y los permisos configuran su espacio de trabajo antes de crear el primer caso de uso.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508510?captions=spa&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508506?learn=on){transcript=true}

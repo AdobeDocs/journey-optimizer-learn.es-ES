@@ -1,6 +1,6 @@
 ---
-title: Habilitar el límite de frecuencia para una campaña de AJO
-description: El límite de frecuencia en Adobe Journey Optimizer se aplica al nivel de oferta individual y depende de la captura de eventos de impresión de oferta y de clics. Esto requiere el seguimiento de los eventos decisioning.propositionDisplay y decisioning.propositionInteract mediante Adobe Web SDK y su asignación a un esquema de evento de experiencia XDM actualizado en Adobe Experience Platform.
+title: Habilitar la restricción de frecuencia para una campaña de AJO
+description: La restricción de frecuencia en Adobe Journey Optimizer se aplica en el nivel de oferta individual y se basa en la captura de eventos tanto de impresión como de clic de la oferta. Esto requiere el seguimiento de los eventos decisioning.propositionDisplay y decisioning.propositionInteract mediante el SDK web de Adobe y su asignación a un esquema de evento de experiencia XDM actualizado en Adobe Experience Platform.
 feature: Decisioning
 role: User
 level: Beginner
@@ -24,35 +24,35 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '230'
-ht-degree: 0%
+ht-degree: 100%
 ---
-# Habilitar el límite de frecuencia para una campaña de AJO
+# Habilitar la restricción de frecuencia para una campaña de AJO
 
-Para aplicar un límite de frecuencia a las ofertas, complete los siguientes pasos:
+Para aplicar la restricción de frecuencia a las ofertas, complete los siguientes pasos:
 
-## Actualización del esquema de evento
+## Actualice el esquema del evento
 
-* Actualice el esquema de evento existente agregando el grupo de campos como se muestra
-* ![esquema de evento](assets/schema.png)
+* Actualice el esquema de evento existente añadiendo el grupo de campos como se muestra
+* ![event-schema](assets/schema.png)
 
-## Actualizar el límite de frecuencia de la oferta
+## Actualizar la restricción de frecuencia de la oferta
 
 
 * ![oferta](assets/offer-capping.png)
 
-## Añadir token de seguimiento a la oferta
+## Añadir el token de seguimiento a la oferta
 
 Editar la política de decisión utilizada en la campaña añadiendo una oferta de reserva
 ![reserva](assets/fallback.png)
 
-El trackingToken y el ItemID se pueden agregar haciendo clic en el icono de directiva Decisión en la navegación izquierda y desglosando el árbol de decisiones para seleccionar el itemID y el trackingToken.
+El trackingToken y el ItemID se pueden añadir haciendo clic en el icono de política de decisión en la navegación izquierda y explorando en profundidad el árbol de decisiones para seleccionar el itemID y el trackingToken.
 
 Añada el ID del elemento y el token de seguimiento al div que contiene la oferta, como se muestra a continuación
 ![id-and-tracking-token](assets/id-and-tracking-token.png)
 
-Esto garantiza que cada oferta procesada incluya un token de seguimiento de datos, que es esencial para lograr un seguimiento preciso de los eventos de impresión y clics.
+Esto garantiza que cada oferta renderizada incluya un data-tracking-token, lo cual es esencial para un seguimiento preciso de los eventos de impresión y clics.
 
 
 Active la campaña modificada.
