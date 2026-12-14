@@ -9,7 +9,6 @@ duration: 78
 last-substantial-update: 2025-05-08T00:00:00.000Z
 jira: KT-18066
 exl-id: 0ea0c787-e18b-489d-8b27-1f4e528cc0bc
-badge: label="Disponibilidad limitada" type="Informative"
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -29,9 +28,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: ht
-source-wordcount: '58'
+source-git-commit: 74f2d6f3d689090bc204c3da1e16aa381143f002
+workflow-type: tm+mt
+source-wordcount: '56'
 ht-degree: 100%
 ---
 # Activación de ejecuciones de recorrido diarias tras la finalización de la segmentación por lotes
