@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Aprenda a utilizar experiencias basadas en código para promover retos de lealtad, mostrar el progreso de los retos y ofrecer contenido personalizado en su aplicación mediante HTML o JSON.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497465/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497468/?captions=spa&learn=on&enablevpops)

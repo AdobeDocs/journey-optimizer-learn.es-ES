@@ -39,4 +39,4 @@ ht-degree: 100%
 
 Utilice indicaciones en lenguaje sencillo para crear, configurar e iniciar retos de lealtad con CX Enterprise Coworker. En este vídeo, descubra cómo establecer públicos, recompensas y programaciones, automatizar la configuración de los recorridos y revisar los datos de los retos.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496528/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496541/?captions=spa&learn=on&enablevpops)

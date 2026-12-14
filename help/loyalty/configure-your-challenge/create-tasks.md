@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Aprenda a crear y configurar tareas de retos de lealtad mediante actividades de compra, gasto y eventos personalizados, incluidas reglas de elegibilidad, exclusiones y plantillas de tareas reutilizables.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496442/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496445/?captions=spa&learn=on&enablevpops)

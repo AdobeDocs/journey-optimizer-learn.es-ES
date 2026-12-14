@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Obtenga información sobre cómo configurar los esquemas XDM y los conjuntos de datos habilitados para perfiles necesarios para recibir datos de miembros de lealtad y datos de evento en Adobe Experience Platform.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504120/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504141/?captions=spa&learn=on)

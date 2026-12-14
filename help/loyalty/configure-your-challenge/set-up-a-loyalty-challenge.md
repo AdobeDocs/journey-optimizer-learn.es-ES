@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Aprenda a configurar un reto de lealtad seleccionando el tipo de reto adecuado, configurando públicos y programaciones, definiendo reglas de participación y controlando cómo se realiza el seguimiento y se recompensa el progreso.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496471/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496474/?captions=spa&learn=on&enablevpops)

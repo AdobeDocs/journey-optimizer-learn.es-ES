@@ -41,4 +41,4 @@ ht-degree: 100%
 
 Aprenda a recuperar datos del reto con una acción personalizada y a utilizarlos para personalizar de forma dinámica tarjetas de contenido y experiencias basadas en código en función del progreso y las recompensas del reto de cada miembro.
 
->[!VIDEO](https://video.tv.adobe.com/v/3503375/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3503387/?captions=spa&learn=on&enablevpops)

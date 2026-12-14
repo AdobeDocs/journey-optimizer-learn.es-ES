@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Aprenda a utilizar Adobe Journey Optimizer Loyalty para convertir los datos de lealtad en experiencias personalizadas con conocimientos con tecnología de IA, gamificación adaptable y perfiles de cliente unificados que impulsan la participación y los resultados de lealtad.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496454/?captions=spa&learn=on&enablevpops)

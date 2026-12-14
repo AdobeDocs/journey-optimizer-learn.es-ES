@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Utilice los informes y paneles de control de retos para medir la participación, las tasas de finalización y los ingresos de su programa de lealtad.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497534/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497562/?captions=spa&learn=on&enablevpops)

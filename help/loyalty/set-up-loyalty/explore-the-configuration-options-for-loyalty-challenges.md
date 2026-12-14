@@ -32,4 +32,4 @@ ht-degree: 100%
 
 Explore las opciones de configuración que admiten los retos de lealtad, incluida la configuración global, la creación de informes, las recompensas, la asignación de eventos, el inventario de productos y las exclusiones. Para obtener instrucciones detalladas sobre la configuración, mire los vídeos dedicados a los proveedores de recompensas y la asignación de eventos.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504405/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3504417/?captions=spa&learn=on&enablevpops)

@@ -36,4 +36,4 @@ ht-degree: 100%
 
 Aprenda a crear una tarjeta de contenido de reto mediante plantillas prediseñadas, imágenes, botones y configuraciones de la aplicación para promocionar retos de lealtad y mostrar el progreso de las personas participantes en su aplicación.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496529/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496532/?captions=spa&learn=on&enablevpops)

@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Aprenda a configurar las recompensas de los retos seleccionando tipos de recompensa, definiendo métodos de envío y recompensando a quienes participan en hitos clave o al completar el reto.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496481/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496484/?captions=spa&learn=on&enablevpops)

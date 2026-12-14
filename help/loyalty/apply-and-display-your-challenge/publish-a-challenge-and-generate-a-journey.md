@@ -37,4 +37,4 @@ ht-degree: 100%
 
 Aprenda a publicar un reto y generar automáticamente un recorrido. Descubra cómo se traducen las comunicaciones de retos en la orquestación de recorrido, revise la estructura del recorrido generada y personalícela con condiciones, toma de decisiones o lógica de optimización adicionales.
 
->[!VIDEO](https://video.tv.adobe.com/v/3498577/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3498580/?captions=spa&learn=on&enablevpops)
